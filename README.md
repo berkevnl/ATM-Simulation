@@ -1,36 +1,24 @@
 # 🏧 ATM-Simulation
 
-ATM-Simulation, C dili kullanılarak geliştirilmiş konsol tabanlı bir ATM uygulamasıdır.  
-Kullanıcının PIN doğrulaması ile sisteme giriş yapmasını, bakiye bilgisini görüntülemesini, para yatırma ve para çekme işlemlerini gerçekleştirmesini sağlar.  
-Bakiye ve PIN bilgileri dosya tabanlı olarak saklanır ve program kapatılsa dahi korunur.
+ATM-Simulation, C dili ile geliştirilmiş konsol tabanlı bir ATM uygulamasıdır.  
+Kullanıcı PIN doğrulaması ile giriş yapar, bakiye sorgular, para yatırır ve çeker.  
+Bakiye ve PIN bilgileri dosyalarda saklanır, program kapatılsa dahi korunur.
 
 ---
 
 ## ✨ Özellikler
 
-- 🔢 4 haneli PIN oluşturma ve doğrulama  
-- 🚫 Maksimum 3 hatalı giriş hakkı  
-- 💰 Bakiye sorgulama  
-- ➕ Para yatırma  
-- ➖ Para çekme  
-- 💾 Bakiye bilgisinin dosyada saklanması  
-- ⚠️ Hatalı girişler için kontrol mekanizmaları  
+- 4 haneli PIN doğrulama  
+- Maksimum 3 hatalı giriş hakkı  
+- Bakiye sorgulama  
+- Para yatırma ve çekme  
+- Dosya tabanlı bakiye ve PIN saklama  
+- Hatalı girişler için kontrol mekanizmaları  
 
 ---
 
 ## 📂 Dosya Yapısı
 
-- `main.c`  
-  Uygulamanın tüm kaynak kodunu içerir.
-
-- `userPin.txt`  
-  Kullanıcının PIN bilgisini saklar.
-
-- `userBalance.txt`  
-  Kullanıcının bakiye bilgisini saklar.
-
----
-
-## 👨‍💻 Geliştirici
-
-**berkevnl**
+- `main.c` – Kaynak kod  
+- `userPin.txt` – PIN bilgisi  
+- `userBalance.txt` – Bakiye bilgisi  
